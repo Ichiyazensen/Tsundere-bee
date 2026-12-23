@@ -1,4 +1,4 @@
-# Tsundere Bee — Credits
+# Tsundere Bee - Credits
 
 > Черновик титров. Список не завершён и будет дополняться по мере выбора музыки и других материалов.
 
@@ -14,8 +14,10 @@
 
 ### Bossfight soundtrack
 
-- **Apoplexy** — Beehunter
+- **Apoplexy** - Beehunter
 
+## FirstPersonController:
+**FirstPersonController** - Unity Technologies
 ---
 
 ## Примечания
