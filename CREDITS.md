@@ -1,10 +1,10 @@
-# Tsundere Bee — Credits
+ Tsundere Bee - Credits
 
 > Черновик титров. Список не завершён и будет дополняться по мере выбора музыки и других материалов.
 
-## CREDITS TO:
+ CREDITS TO:
 
-### Artists
+ Artists
 
 - Exploration Etudes
   - *Song 1*
@@ -12,13 +12,15 @@
   - *Song 3*
   - etc.
 
-### Bossfight soundtrack
+ Bossfight soundtrack
 
-- **Apoplexy** — Beehunter
+- Apoplexy - Beehunter
 
+ FirstPersonController:
+FirstPersonController - Unity Technologies
 ---
-
-## Примечания
+"Wall Frame Paspatur" (https://skfb.ly/6WNuq) by Pedro França is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
+ Примечания
 
 - Это предварительный список, а не окончательные титры.
 - В список будут добавляться новые музыкальные произведения и их авторы.
