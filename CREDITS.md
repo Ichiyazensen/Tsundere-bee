@@ -19,9 +19,9 @@
  FirstPersonController:
 FirstPersonController  Unity Technologies
 
-"Framed Painting" () by Seth Santos is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
-
- Примечания
+"Framed Painting" - by Seth Santos
+Materials Stylized - by JulioVII
+ Примечания:
 
  Это предварительный список, а не окончательные титры.
  В список будут добавляться новые музыкальные произведения и их авторы.
