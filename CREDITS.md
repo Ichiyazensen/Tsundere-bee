@@ -23,6 +23,7 @@ FirstPersonController  Unity Technologies
 Materials Stylized - by JulioVII
 "wooden garden flower stand" - by 5CNG5 
 "shovel" -  by Sergi Ezquerra
+"Stylized Flowers and Dandelions" - by PixelTea
 
  Примечания:
 
