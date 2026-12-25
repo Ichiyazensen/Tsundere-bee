@@ -21,8 +21,8 @@ FirstPersonController  Unity Technologies
 
 "Framed Painting" - by Seth Santos
 Materials Stylized - by JulioVII
-"wooden garden flower stand" by 5CNG5 
-
+"wooden garden flower stand" - by 5CNG5 
+"shovel" -  by Sergi Ezquerra
 
  Примечания:
 
