@@ -4,7 +4,7 @@
 
  CREDITS TO:
 
- Artists
+Sounds and music
 
  Exploration Etudes
    Song 1
@@ -12,19 +12,18 @@
    Song 3
    etc.
 
- Bossfight soundtrack
+ Bossfight soundtrack: Apoplexy - Beehunter
 
- Apoplexy  Beehunter
-
- FirstPersonController:
+MODELS AND ASSETS
+Allsky free by rpgwhitelock(who cares about skybox? it wont be seen)
 FirstPersonController  Unity Technologies
-
-"Framed Painting" - by Seth Santos
-Materials Stylized - by JulioVII
-"wooden garden flower stand" - by 5CNG5 
-"shovel" -  by Sergi Ezquerra
-"Stylized Flowers and Dandelions" - by PixelTea
-
+"Framed Painting"  by Seth Santos
+Materials Stylized  by JulioVII
+"wooden garden flower stand"  by 5CNG5 
+"shovel"   by Sergi Ezquerra
+"Stylized Flowers and Dandelions"  by PixelTea
+Low poly foliage by Red-coders
+Low poly nature pack by BDstudios(thank god this was free asset pack, but i wont use this(probably...))
  Примечания:
 
  Это предварительный список, а не окончательные титры.
